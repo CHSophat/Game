@@ -1,0 +1,12 @@
+{
+  "type": "postgres",
+  "host": "localhost",
+  "port": 5432,
+  "username": "aag",
+  "password": "aag_pass",
+  "database": "airplane_attack",
+  "synchronize": false,
+  "logging": false,
+  "entities": ["src/entities/*.ts"],
+  "migrations": ["src/migrations/*.ts"]
+}
